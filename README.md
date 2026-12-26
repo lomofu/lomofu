@@ -1,3 +1,5 @@
+**English** · [简体中文](README.zh-CN.md)
+
 [![Lomo Fu — Full-stack developer](./horizon.svg)](https://lomofu.com/)
 
 ### Hi, I’m Lomo 👋
