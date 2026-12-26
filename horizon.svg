@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230">
+<title>Lomo Fu • Full-stack developer</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".32"><stop stop-color="#0d1836"/><stop offset=".48" stop-color="#1c3156"/><stop offset="1" stop-color="#846699"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2ba"/><stop offset="1" stop-color="#ff7463"/></linearGradient>
+<pattern id="lines" width="1" height="7" patternUnits="userSpaceOnUse"><path stroke="#291b54" opacity=".25" d="M0 1h1"/></pattern>
+</defs>
+<rect width="1000" height="230" rx="16" fill="url(#sky)"/>
+<g fill="#fff6d3"><circle cx="555" cy="60" r="2"/><circle cx="628" cy="84" r="1"/><circle cx="876" cy="28" r="1.5"/><circle cx="492" cy="90" r="1"/><circle cx="681" cy="27" r="1"/><path d="M925 54l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></g>
+<circle cx="777" cy="123" r="105" fill="#ffd3a1" opacity=".09"/>
+<circle cx="777" cy="123" r="83" fill="url(#sun)"/>
+<circle cx="777" cy="123" r="83" fill="url(#lines)"/>
+<path fill="#645982" d="M405 230l177-89 41 7 87-47 88 54 71-54 24 6 107-42v149q0 16-16 16z"/>
+<path fill="#323960" d="M395 230l211-109 54 28 35-7 109 40 111-67 85 25v74q0 16-16 16z"/>
+<path fill="#101d39" d="M344 230l188-75 121 37 62-12 51 10 103-33 36 6 95-39v90q0 16-16 16z"/>
+<g font-family="Menlo,Consolas,monospace" fill="#8feadd"><text x="50" y="56" font-size="19">~/lomofu $ whoami</text>
+<text x="46" y="137" font-weight="700" font-size="82" fill="#fff9ea" font-family="Helvetica,Arial,sans-serif" letter-spacing="-4">Lomo Fu</text>
+<text x="51" y="183" font-size="23" fill="#e0e9ff">Full-stack developer</text><path d="M349 164h12v23h-12z"/></g>
+</svg>
